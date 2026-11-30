@@ -8,8 +8,8 @@
 #     brew tap thienanblog/tap
 #     brew install --cask screentale
 cask "screentale" do
-  version "1.51.0"
-  sha256 "21bc368ec91b8ddcbf2d913decdeca233c41d84a5b2c8427513567df7603a123"
+  version "1.52.0"
+  sha256 "9c5141c1c10940df3dfc48a01a710d5bca818aadca6850105d84c69fc51315c1"
 
   url "https://github.com/thienanblog/screentale-releases/releases/download/v#{version}/ScreenTale-#{version}.dmg"
   name "ScreenTale"

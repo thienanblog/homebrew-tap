@@ -8,8 +8,8 @@
 #     brew tap thienanblog/tap
 #     brew install --cask screentale
 cask "screentale" do
-  version "1.50.0"
-  sha256 "7c3c39a2f29ac2e9f4930114461554866ed04a889726f497064df9f9d18cc9ed"
+  version "1.51.0"
+  sha256 "21bc368ec91b8ddcbf2d913decdeca233c41d84a5b2c8427513567df7603a123"
 
   url "https://github.com/thienanblog/screentale-releases/releases/download/v#{version}/ScreenTale-#{version}.dmg"
   name "ScreenTale"
@@ -50,9 +50,8 @@ cask "screentale" do
   ]
 
   caveats <<~EOS
-    Homebrew installs the same Production build as the direct download. An active trial or
-    lifetime license is required for clean exports and automatic updates; without one,
-    ScreenTale remains available in Free mode with watermarked visual exports.
+    Homebrew installs the same Production build as the direct download. ScreenTale is free,
+    with no watermark. Sign in with a free ScreenTale Web account before your first export.
 
     ScreenTale needs Screen Recording and Accessibility permission before it can record.
     macOS cannot grant either from a dialog — open the app and follow the prompts, which

@@ -50,8 +50,10 @@ cask "screentale" do
   ]
 
   caveats <<~EOS
-    Homebrew installs the same Production build as the direct download. ScreenTale is free,
-    with no watermark. Sign in with a free ScreenTale Web account before your first export.
+    Homebrew installs the same Production build as the direct download. Recording and editing
+    are free. Sign in with a free ScreenTale Web account before your first export. Video, GIF
+    and image exports include a ScreenTale watermark unless your account has an active 30-day
+    Launch Pass or a lifetime license.
 
     ScreenTale needs Screen Recording and Accessibility permission before it can record.
     macOS cannot grant either from a dialog — open the app and follow the prompts, which

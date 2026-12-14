@@ -5,8 +5,10 @@
 # it here means a change to how the app is installed lands in the same review as the change
 # that caused it.
 #
-#     brew tap thienanblog/tap
-#     brew install --cask screentale
+#     brew install thienanblog/tap/screentale
+#
+# The full name matters: Homebrew 6 and later refuse a short name from a tap the user has not
+# trusted, while the full name trusts this cask only.
 cask "screentale" do
   version "1.70.0"
   sha256 "9b0553f701dd3661c6ecb6d6a5390537a9ab8a19eb16789be7e85725e3c589ad"

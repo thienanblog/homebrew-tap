@@ -10,8 +10,8 @@
 # The full name matters: Homebrew 6 and later refuse a short name from a tap the user has not
 # trusted, while the full name trusts this cask only.
 cask "screentale" do
-  version "1.78.3"
-  sha256 "4ccac0631f38d9e49e89c7c2b78b8423b56a4d015d39d170865839e1c4675434"
+  version "1.79.0"
+  sha256 "d44a852cd2653bf17384a7f15c4f8d6848a0006da9e240ea27d80469b4cd5df2"
 
   url "https://github.com/thienanblog/screentale-releases/releases/download/v#{version}/ScreenTale-#{version}.dmg"
   name "ScreenTale"

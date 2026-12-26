@@ -10,8 +10,8 @@
 # The full name matters: Homebrew 6 and later refuse a short name from a tap the user has not
 # trusted, while the full name trusts this cask only.
 cask "screentale" do
-  version "1.88.1"
-  sha256 "ac2b835d566f4139776839784baa9409f7986fa34838a08a25df02066eef05e8"
+  version "1.88.4"
+  sha256 "1116c835873ee9d27bb9bb4f3e708f2c858ebd5ed86d40db04f0eba0ad837ccf"
 
   url "https://github.com/thienanblog/screentale-releases/releases/download/v#{version}/ScreenTale-#{version}.dmg"
   name "ScreenTale"
@@ -54,8 +54,8 @@ cask "screentale" do
   caveats <<~EOS
     Homebrew installs the same Production build as the direct download. Recording and editing
     are free. Sign in with a free ScreenTale Web account before your first export. Video, GIF
-    and image exports include a ScreenTale watermark unless your account has an active 30-day
-    Launch Pass or a lifetime license.
+    and image exports include a ScreenTale watermark unless your account has an active 14-day
+    free trial or a lifetime license.
 
     ScreenTale needs Screen Recording and Accessibility permission before it can record.
     macOS cannot grant either from a dialog — open the app and follow the prompts, which
